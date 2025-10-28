@@ -1,0 +1,18 @@
+{
+  "users": [
+    {
+      "id": "user_1761638415236_ws55kqaax",
+      "username": "paul",
+      "password": "admin"
+    }
+  ],
+  "tickets": [
+    {
+      "title": "book flight",
+      "description": "booking an air flight",
+      "priority": "Medium",
+      "status": "open",
+      "id": 1761638479995
+    }
+  ]
+}
